@@ -36,8 +36,3 @@ ll.delfirst()
 ll.traverse()
 ll.dellast()
 ll.traverse()
-
-
-
-      
-
